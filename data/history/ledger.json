@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "now": "2026-11-15T01:57:40.575Z",
+  "now": "2026-11-22T01:54:30.939Z",
   "documents": [],
   "events": [
     {
@@ -3099,6 +3099,156 @@
       "referenceMetadataVerified": true,
       "url": "https://x.com/thsottiaux/status/2121062974161092792",
       "text": "How can codex be improved? Try not to say model."
+    },
+    {
+      "id": "2121845965997101118",
+      "at": "2026-11-15T06:01:14.942Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-15T06:06:18.568Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2121845965997101118",
+      "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming & defense factory... What can we do better or improve?"
+    },
+    {
+      "id": "2122206990101536852",
+      "at": "2026-11-16T05:55:49.796Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-16T17:55:05.437Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2122206990101536852",
+      "text": "Codex team might have actually fixed the \"model at capacity\" errors that have been pestering you."
+    },
+    {
+      "id": "2122753991000133943",
+      "at": "2026-11-17T18:09:24.973Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-18T15:14:14.125Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2122753991000133943",
+      "text": "GPT-6.2 Sol & Astra are *finally* here. We've also expanded ultrafast to Pro 200 plans for GPT-6.2 Sol, it's my go-to model for most day to day things."
+    },
+    {
+      "id": "2122929634916679820",
+      "at": "2026-11-18T05:47:21.746Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-20T05:44:53.333Z",
+      "truncated": true,
+      "url": "https://x.com/thsottiaux/status/2122929634916679820",
+      "text": "One of the funny reasons for the difference in vibes between the influencers and the crowd today on 6.2 Sol/Astra is that we gave a few folks access a while ago and then made a lot of changes in the last 3-4 days and I'm pretty sure no re-testing was done within those days and…"
+    },
+    {
+      "id": "2123113107048501273",
+      "at": "2026-11-18T17:56:24.911Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-18T17:58:25.583Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123113107048501273",
+      "text": "How is 6.2 Sol treating you today?"
+    },
+    {
+      "id": "2123175166519992652",
+      "at": "2026-11-18T22:03:01.042Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-18T22:04:17.369Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2123175166519992652",
+      "text": "GPT-6.2 Astra is pretty good at hard things. Here the team shared some results on AMD and Jalapeño chip optimizations. I do get the feedback on its communication style and we're working on that, but for really the hardest tasks in the world it does seem to be in a league of its own at the moment."
+    },
+    {
+      "id": "2123505331531882923",
+      "at": "2026-11-19T19:54:58.515Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-19T19:55:11.869Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123505331531882923",
+      "text": "Tokens go brrrrrr. Going to need more compute."
+    },
+    {
+      "id": "2123556256392847657",
+      "at": "2026-11-19T23:17:19.948Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-19T23:25:26.572Z",
+      "truncated": true,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123556256392847657",
+      "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. We’re also bringing dots to all"
+    },
+    {
+      "id": "2123557171321561133",
+      "at": "2026-11-19T23:20:58.084Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-21T23:26:14.868Z",
+      "truncated": true,
+      "url": "https://x.com/thsottiaux/status/2123557171321561133",
+      "text": "We’re also working on a new mobile experience for ChatGPT! It’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex,"
+    },
+    {
+      "id": "2123612433923051976",
+      "at": "2026-11-20T03:00:33.715Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-20T03:00:41.012Z",
+      "truncated": false,
+      "quotedPostId": "2123557171321561133",
+      "quotedRelationProvenance": "official-page-data",
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123612433923051976",
+      "text": "Le ChatGPT 2.0 https://t.co/QooOVLPLlf"
+    },
+    {
+      "id": "2123861214644347122",
+      "at": "2026-11-20T19:29:07.661Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-20T19:33:57.605Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123861214644347122",
+      "text": "Team is locked in, upgrade your desktop app. Faster, simpler and a lot more pleasant to use. https://t.co/1X8M5JwL77"
+    },
+    {
+      "id": "2123864112694509995",
+      "at": "2026-11-20T19:40:38.610Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-20T19:44:31.881Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123864112694509995",
+      "text": "First tweet from Akshay. Be nice to this one, he’s special. https://t.co/GNLkstqT9K"
+    },
+    {
+      "id": "2123997735326232775",
+      "at": "2026-11-21T04:31:36.728Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-21T04:33:13.457Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2123997735326232775",
+      "text": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this."
+    },
+    {
+      "id": "2124277855131664869",
+      "at": "2026-11-21T23:04:42.494Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-21T23:05:08.629Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2124277855131664869",
+      "text": "Going to check out this threads thing"
     }
   ],
   "timeline": [
