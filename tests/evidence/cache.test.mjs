@@ -86,3 +86,8 @@ test('different processes and restart share persisted discovery and original cac
  expect((await readFile(log,'utf8')).trim().split('\n')).toHaveLength(4);
  }finally{await rm(dir,{recursive:true,force:true});}
 },10000);
+
+test('incident-only corrections invalidate shared source snapshots without clearing permanent originals',async()=>{
+ const r=await trial(`await collect();const before=calls.length;const ledger=await read_state('ledger');ledger.documents=[{id:'incident',status:'resolved'}];await write_state('ledger',ledger);const fresh=await collect(),after=calls.length,hit=await collect();console.log(JSON.stringify({before,after,final:calls.length,fresh:fresh.collectionReuse.state,hit:hit.collectionReuse.state,posts:hit.posts.length}));`);
+ expect(r.after).toBeGreaterThan(r.before);expect(r.final).toBe(r.after);expect(r.fresh).toBe('fresh');expect(r.hit).toBe('cached');expect(r.posts).toBeGreaterThan(0);
+});

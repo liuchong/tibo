@@ -51,12 +51,12 @@ test('a real reopen has its own transition time; future lifecycle updates are no
  expect(documents_from(snapshot({sources:[{...source,at:'2026-09-27T00:00:00Z'}]}))).toEqual([]);
 });
 
-test('ongoing older Codex incidents remain context, metadata-only records and unknown states cannot become active outages',async()=>{
+test('old unchanged incidents expire from forecast context even after a fresh fetch; unknown states cannot become active outages',async()=>{
  const {judge}=await import('../../dist/src/app/engine.mjs');const {report_evidence}=await import('../../dist/src/presentation/forecast-evidence.mjs');
  const ongoing={...incident,name:'Codex elevated errors',status:'monitoring',created_at:'2026-09-01T00:00:00Z',incident_updates:[{created_at:'2026-09-01T00:00:00Z',status:'monitoring',body:'Codex errors remain under investigation'}]};
  const source={name:'status',ok:true,at:'2026-09-25T00:00:00Z',body:JSON.stringify({incidents:[ongoing]})};
- const result=judge(snapshot({sources:[source]}));expect(result.forecast.information.activeIncident).toBe(true);
- expect(report_evidence(result).some(r=>r.kind==='active-incident')).toBe(true);
+ const result=judge(snapshot({sources:[source]}));expect(result.forecast.information.activeIncident).toBe(false);
+ expect(report_evidence(result).some(r=>r.kind==='active-incident')).toBe(false);
  expect(documents_from(snapshot({sources:[{...source,at:'2026-09-01T00:00:00Z'}]}))).toEqual([]);
  const unknown={...incident,status:'unknown',incident_updates:[]},missing={...incident,created_at:null,incident_updates:[]};
  const other=judge(snapshot({sources:[{...source,body:JSON.stringify({incidents:[unknown,missing]})}]}));expect(other.forecast.information.activeIncident).toBe(false);

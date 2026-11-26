@@ -11,7 +11,7 @@ function input(){return snapshot({now:'2026-10-07T13:07:12Z',events:[...snapshot
  post(24,'Over the next 28 days, each day we’ll either ship one thing that is a clear improvement or ship a full reset.',{id:planId,at:'2026-10-04T20:33:43Z'}),
  post(24,'Also! Good evening!!',{id:'2107676653895967106',at:'2026-10-07T03:37:27Z'})]});}
 function docs(result,documents){result.ai={documents,features:{brief:{state:'ok',value:{summary:'Not a forecast fact'}},forecast:{state:'blocked',reason:'private-failure'}}};return result;}
-const incident={id:'incident-real',type:'incident',at:'2026-10-07T12:00:00Z',text:'Codex service error rates are elevated. We are investigating.',url:'https://status.openai.com/incidents/real',status:'investigating',provenance:'official-status'};
+const incident={id:'incident-real',type:'incident',at:'2026-10-07T12:00:00Z',text:'Codex service error rates are elevated. We are investigating.',url:'https://status.openai.com/incidents/real',status:'investigating',collectedAt:'2026-10-07T13:00:00Z',provenance:'official-status'};
 test('actual-clock concise output is identical across native and business rendering, including fixed-slot title override',()=>{
  const r=judge(input()),text=render_report(r);expect(public_forecast(r,'both')).toBe(text);
  expect(text).toContain('北京时间 10-07 21:07');expect(text).toContain('距今 9.5 小时');expect(text).toContain('本次重置已处理');expect(text).not.toContain('Good evening');
@@ -30,7 +30,7 @@ test('supporting evidence must have recent dated original material; duplicates, 
  {id:'unknown',type:'post',at:incident.at,author:'random',text:'Codex reset all accounts!',url:'https://x.com/random/status/2107676653895967106',provenance:'official-post'},
  {id:'static-doc',type:'page',at:null,text:'Codex usage limits reset weekly.',url:'https://help.openai.com/en/articles/123',provenance:'official-page'}]);
  const rows=report_evidence(r);expect(rows.map(x=>x.author)).toEqual(['Tibo','Tibo','OpenAI']);expect(rows.at(-1).url).toBe(incident.url);
- const text=render_report(r);expect(text).not.toMatch(/AI任务|Not a forecast fact|private-failure|stale|future|undated|snippet|static-doc|random/);expect(text).toContain('事故仍在处理中');
+ const text=render_report(r);expect(text).not.toMatch(/AI任务|Not a forecast fact|private-failure|stale|future|undated|snippet|static-doc|random/);expect(text).toContain('相关服务问题调查中');
 });
 test('authenticated official account originals can supplement Tibo; unrelated personal observations cannot',()=>{
  const r=docs(judge(input()),[{id:'public-post-2107676653895967106',type:'post',at:'2026-10-07T12:00:00Z',author:'openaidevs',text:'Codex usage rate limits will change for eligible accounts.',url:'https://x.com/openaidevs/status/2107676653895967106',provenance:'official-post'}]);

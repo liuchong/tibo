@@ -1,34 +1,12 @@
 (module tibo.evidence.research
   (import "../platform/host.eli" Date RegExp Number)
   (import "./html.eli" parse-html html-text decode-entities)
+  (import "./incidents.eli" incident-timeline recent-incident? latest-incidents)
   (import "../platform/privacy.eli" public-text)
   (import "../platform/util.eli" recent matches match iso fail canonical-text)
   (defun xml-field (text field)
     (let ((m (match (str "<" field "(?:\\s[^>]*)?>([\\s\\S]*?)</" field ">") text)))
       (if m (decode-entities (js-call (js-call (get m 1) :replaceAll "<![CDATA[" "") :replaceAll "]]>" "")) "")))
-  (defun incident-status (status)
-    (if (= status "postmortem") "resolved"
-      (if (js-call (js-array "investigating" "identified" "monitoring" "resolved") :includes status) status "unknown")))
-  (defun incident-timeline (item now)
-    (let* ((start (Date/parse (get item :created_at ""))) (end (Date/parse now))
-      (rows (js-call (get item :incident_updates (js-array)) :filter (lambda (u)
-        (let ((at (Date/parse (get u :created_at ""))))
-          (and (Number/isFinite at) (>= at start) (<= at end)
-            (not (= (incident-status (get u :status)) "unknown")))))))
-      (status "unknown") (changed start) (resolved nil))
-      (unless (and (Number/isFinite start) (<= start end)) (fail "incident-publication-time"))
-      (js-call rows :sort (lambda (a b) (- (Date/parse (get a :created_at)) (Date/parse (get b :created_at)))))
-      (js-call rows :forEach (lambda (u)
-        (let ((next (incident-status (get u :status))))
-          ;; Repeated resolved updates and a later write-up do not reopen the
-          ;; event clock. An actual reopen is a new lifecycle transition.
-          (unless (= next status)
-            (setq status next changed (Date/parse (get u :created_at)))
-            (setq resolved (when (= status "resolved") (iso changed)))))))
-      (when (= (get rows :length) 0) (setq status (incident-status (get item :status))))
-      (js-object :publishedAt (iso start) :at (iso changed) :status status :resolvedAt resolved
-        :updates (if (> (get rows :length) 1) (js-array (get rows (- (get rows :length) 1)) (get rows 0)) rows)
-        :timeGrade (if (> (get rows :length) 0) "state-transition" "publication-only"))))
   (defun documents-from (snapshot)
     (let ((documents (js-array)) (now (get snapshot :now)))
       (js-call (get snapshot :sources) :forEach (lambda (source)
@@ -40,9 +18,7 @@
                 (try (let* ((timeline (incident-timeline item now)) (updates (get timeline :updates))
                   (components (js-call (js-call (get item :components (js-array)) :map (lambda (c) (get c :name ""))) :join ","))
                   (text (public-text (str (get item :name "") ". " components ". " (js-call (js-call updates :map (lambda (u) (get u :body ""))) :join " ")) 1200)))
-                  (when (and (if (js-call (js-array "investigating" "identified" "monitoring") :includes (get timeline :status))
-                    (and (get source :at) (recent (get source :at) now 48))
-                    (recent (get timeline :at) now 48)) (matches "codex" text))
+                  (when (and (recent-incident? (Object/assign (js-object :collectedAt (get source :at)) timeline) now) (matches "codex" text))
                     (js-call documents :push (js-object :id (str "incident-" (public-text (get item :id) 80)) :type "incident"
                       :at (get timeline :at) :publishedAt (get timeline :publishedAt) :resolvedAt (get timeline :resolvedAt)
                       :collectedAt (get source :at) :metadataUpdatedAt (get item :updated_at) :timeGrade (get timeline :timeGrade)
@@ -61,7 +37,7 @@
                       (js-call documents :push (js-object :id (str "release-" (get documents :length)) :type "release" :at (iso at)
                         :text text :url url :provenance "official-release"))))))))
             (catch error nil)))))
-      (js-call documents :slice 0 6)))
+      (js-call (latest-incidents documents now) :slice 0 6)))
   (defun sources-of (input)
     (js-call (js-call (get input :posts (js-array)) :concat (get input :documents (js-array))) :concat
       (js-call (js-array (get input :lastGlobal) (get input :lastBanked)) :filter

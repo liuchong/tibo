@@ -68,3 +68,8 @@ test('all configured time zones invalidate both AI and native caches, including 
  const r=await trial(`const states=[];for(const noAi of [false,true]){states.push((await cached_forecast({noAi},generate)).reuse.state);states.push((await cached_forecast({noAi},generate)).reuse.state);process.env.TIBO_FORECAST_TIMEZONE=noAi?'Asia/Tokyo':'UTC';states.push((await cached_forecast({noAi},generate)).reuse.state);process.env.TIBO_SCHEDULE_TIMEZONE=noAi?'Asia/Tokyo':'UTC';states.push((await cached_forecast({noAi},generate)).reuse.state)}await invalidate_forecast();await cached_forecast({noAi:true},async()=>{calls++;process.env.TIBO_TIMEZONE='America/New_York';return result()});const changed=await cached_forecast({noAi:true},generate);console.log(JSON.stringify({states,changed:changed.reuse.state}));`);
  expect(r.states).toEqual(['fresh','cached','fresh','fresh','fresh','cached','fresh','fresh']);expect(r.changed).toBe('fresh');
 });
+
+test('incident-only state changes invalidate a forecast even when posts and reset history are unchanged',async()=>{
+ const r=await trial(`await write_state('ledger',{events:[],posts:[],documents:[{id:'incident',status:'monitoring'}]});await cached_forecast({},generate);const hit=await cached_forecast({},generate);const ledger=await read_state('ledger');ledger.documents[0].status='resolved';await write_state('ledger',ledger);const next=await cached_forecast({},generate),again=await cached_forecast({},generate);console.log(JSON.stringify({calls,hit:hit.reuse.state,next:next.reuse.state,again:again.reuse.state}));`);
+ expect(r).toMatchObject({calls:2,hit:'cached',next:'fresh',again:'cached'});
+});
