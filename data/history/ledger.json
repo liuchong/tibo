@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "now": "2026-11-22T01:54:30.939Z",
+  "now": "2026-11-29T02:46:40.125Z",
   "documents": [],
   "events": [
     {
@@ -580,6 +580,18 @@
         "2115273253711409208"
       ],
       "url": "https://x.com/thsottiaux/status/2115330127886463244"
+    },
+    {
+      "id": "2125853628250599730",
+      "at": "2026-11-26T07:26:16.082Z",
+      "global": false,
+      "banked": true,
+      "observed": false,
+      "provenance": "primary",
+      "kind": "banked",
+      "state": "completed",
+      "timeBasis": "official-announcement",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730"
     }
   ],
   "posts": [
@@ -3249,6 +3261,123 @@
       "referenceMetadataVerified": true,
       "url": "https://x.com/thsottiaux/status/2124277855131664869",
       "text": "Going to check out this threads thing"
+    },
+    {
+      "id": "2124322968499282388",
+      "at": "2026-11-22T02:03:58.359Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-22T09:40:35.029Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2124322968499282388",
+      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?"
+    },
+    {
+      "id": "2124922313019953319",
+      "at": "2026-11-23T17:45:33.228Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-23T17:49:36.349Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2124922313019953319",
+      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. Already on Business? We will have a gift for you, too. Stay tuned 👀 pic.twitter.com/Lw8q9Qw00r"
+    },
+    {
+      "id": "2124923055072043052",
+      "at": "2026-11-23T17:48:30.147Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-23T17:49:36.349Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2124923055072043052",
+      "text": "Inside OpenAI, dots are quickly becoming the primary way to get things done. We have dots building the dots system. https://t.co/5YtdTspKBk"
+    },
+    {
+      "id": "2124998553856844186",
+      "at": "2026-11-23T22:48:30.460Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-23T22:50:38.163Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2124998553856844186",
+      "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you. Together with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year."
+    },
+    {
+      "id": "2125027477877887231",
+      "at": "2026-11-24T00:43:26.484Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-25T15:10:46.688Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2125027477877887231",
+      "text": "Worth listening to if you're curious what goes on in the minds of the people at OpenAI who are obsessively trying to patch all the flaws in OSS software and infrastructure we all rely on"
+    },
+    {
+      "id": "2125141302501417232",
+      "at": "2026-11-24T08:15:44.389Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-24T22:02:29.604Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2125141302501417232",
+      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. Everything needs to be built to be operated safely by aligned agents at machine speed."
+    },
+    {
+      "id": "2125284868414394550",
+      "at": "2026-11-24T17:46:13.170Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-24T17:50:23.728Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2125284868414394550",
+      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll out more broadly. Let us know what you think and where we can improve!"
+    },
+    {
+      "id": "2125299248782778588",
+      "at": "2026-11-24T18:43:21.717Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-24T18:44:36.726Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2125299248782778588",
+      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!"
+    },
+    {
+      "id": "2125299467691987445",
+      "at": "2026-11-24T18:44:13.909Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-24T22:02:29.604Z",
+      "truncated": false,
+      "url": "https://x.com/thsottiaux/status/2125299467691987445",
+      "text": "Sign up for ChatGPT Business:"
+    },
+    {
+      "id": "2125784147889393806",
+      "at": "2026-11-26T02:50:10.673Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-29T02:46:40.125Z",
+      "truncated": true,
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. We’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2…"
+    },
+    {
+      "id": "2125853628250599730",
+      "at": "2026-11-26T07:26:16.082Z",
+      "author": "thsottiaux",
+      "provenance": "primary",
+      "cachedAt": "2026-11-26T07:31:14.090Z",
+      "truncated": false,
+      "referenceMetadataVerified": true,
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "text": "Banked reset is online"
     }
   ],
   "timeline": [
@@ -4464,6 +4593,33 @@
       "state": "announced",
       "eventId": "2120999993079451919",
       "url": "https://x.com/thsottiaux/status/2120999993079451919"
+    },
+    {
+      "id": "2125299248782778588",
+      "at": "2026-11-24T18:43:21.717Z",
+      "global": false,
+      "banked": true,
+      "provenance": "primary",
+      "kind": "banked",
+      "state": "announced",
+      "eventId": "2125299248782778588",
+      "url": "https://x.com/thsottiaux/status/2125299248782778588"
+    },
+    {
+      "id": "2125853628250599730",
+      "at": "2026-11-26T07:26:16.082Z",
+      "global": false,
+      "banked": true,
+      "provenance": "primary",
+      "kind": "banked",
+      "state": "completed",
+      "eventId": "2125853628250599730",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "completionBasis": "reviewed-public-announcement",
+      "completionQuote": "Banked reset is online",
+      "evidencePostIds": [
+        "2125853628250599730"
+      ]
     }
   ]
 }
